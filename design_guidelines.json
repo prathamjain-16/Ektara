@@ -1,0 +1,159 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "EKTARA",
+      "core_values": ["Dignity", "Progress", "Community", "Trust"],
+      "emotional_tone": "Warm, Grounded, Empowering, Simple",
+      "visual_metaphor": "The Single String (Ektara) - Harmony in simplicity"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Public Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-semibold",
+        "h4": "text-xl md:text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Public+Sans:wght@300;400;500;600;700&display=swap"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#2C3E6F",
+          "foreground": "#FFFFFF",
+          "description": "Deep Navy - Trust, Stability, Authority"
+        },
+        "secondary": {
+          "DEFAULT": "#D4A547",
+          "foreground": "#1A202C",
+          "description": "Harvest Gold - Prosperity, Success, Value"
+        },
+        "accent": {
+          "DEFAULT": "#E07A5F",
+          "foreground": "#FFFFFF",
+          "description": "Terracotta Clay - Earthy, Urgent, Human"
+        },
+        "background": {
+          "light": "#FDFBF7",
+          "dark": "#0F172A",
+          "description": "Warm Paper (Light) / Deep Night (Dark)"
+        },
+        "surface": {
+          "light": "#FFFFFF",
+          "dark": "#1E293B",
+          "description": "Card backgrounds"
+        },
+        "muted": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#64748B"
+        }
+      },
+      "gradients": {
+        "hero": "linear-gradient(135deg, #2C3E6F 0%, #1E293B 100%)",
+        "gold_glow": "linear-gradient(135deg, #D4A547 0%, #F6E05E 100%)"
+      }
+    },
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "section_padding": "py-12 md:py-20",
+      "card_padding": "p-6 md:p-8",
+      "touch_target": "min-h-[44px] min-w-[44px]"
+    },
+    "borders": {
+      "radius": {
+        "sm": "rounded-sm",
+        "md": "rounded-md",
+        "lg": "rounded-lg",
+        "xl": "rounded-xl",
+        "full": "rounded-full"
+      },
+      "width": {
+        "default": "border",
+        "thick": "border-2"
+      }
+    },
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(0,0,0,0.08)]",
+      "hover": "shadow-[0_8px_24px_rgba(0,0,0,0.12)]",
+      "inner": "shadow-inner"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#2C3E6F] text-white hover:bg-[#1E293B] h-12 px-6 rounded-lg font-medium transition-all active:scale-95 shadow-md",
+      "secondary": "bg-[#D4A547] text-[#1A202C] hover:bg-[#B78B35] h-12 px-6 rounded-lg font-medium transition-all active:scale-95",
+      "outline": "border-2 border-[#2C3E6F] text-[#2C3E6F] hover:bg-[#2C3E6F]/5 h-12 px-6 rounded-lg font-medium transition-all",
+      "ghost": "hover:bg-slate-100 text-slate-700 h-12 px-4 rounded-lg font-medium transition-all",
+      "icon": "h-12 w-12 rounded-full flex items-center justify-center hover:bg-slate-100 transition-all"
+    },
+    "cards": {
+      "base": "bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.08)] overflow-hidden",
+      "interactive": "hover:shadow-[0_8px_24px_rgba(0,0,0,0.12)] hover:-translate-y-1 transition-all duration-300 cursor-pointer"
+    },
+    "inputs": {
+      "base": "h-14 px-4 rounded-lg border-2 border-slate-200 focus:border-[#2C3E6F] focus:ring-2 focus:ring-[#2C3E6F]/20 outline-none transition-all w-full bg-white dark:bg-slate-900 text-lg",
+      "label": "block text-sm font-semibold text-slate-700 mb-2 ml-1"
+    },
+    "navigation": {
+      "bottom_bar": "fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 h-16 flex items-center justify-around z-50 pb-safe",
+      "sidebar": "fixed left-0 top-0 h-full w-64 bg-[#2C3E6F] text-white transform transition-transform duration-300 z-40"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": {
+        "url": "https://images.pexels.com/photos/15634100/pexels-photo-15634100.jpeg",
+        "alt": "Bustling Indian market street",
+        "usage": "Hero section background with overlay"
+      },
+      "persona_tailor": {
+        "url": "https://images.pexels.com/photos/17293003/pexels-photo-17293003.jpeg",
+        "alt": "Indian tailor working",
+        "usage": "Testimonials or Borrower Profile example"
+      },
+      "finance_texture": {
+        "url": "https://images.pexels.com/photos/14907338/pexels-photo-14907338.jpeg",
+        "alt": "Indian Rupees",
+        "usage": "Loan section headers or backgrounds"
+      },
+      "logo": {
+        "url": "https://customer-assets.emergentagent.com/job_2311f294-bf6c-42c1-9134-83ca44df8301/artifacts/ta8ejr4x_Gemini_Generated_Image_zdex30zdex30zdex.png",
+        "alt": "Ektara Logo"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 2px, rounded caps"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for normal text, 3:1 for large text.",
+    "touch_targets": "Minimum 44x44px for all interactive elements.",
+    "audio_support": "All text inputs and long descriptions MUST have a 'Play Audio' button next to them.",
+    "focus_states": "Visible focus rings (2px solid #D4A547) for keyboard navigation."
+  },
+  "layout_rules": {
+    "mobile_first": "Design for 360px width first. Use single column layouts.",
+    "bento_grid": "Use grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6.",
+    "safe_area": "Respect safe areas on mobile (padding-bottom for iPhone home bar)."
+  },
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Avoid pure black (#000000). Use #0F172A or #1E293B.",
+    "Use 'Manrope' for all headings and 'Public Sans' for body text.",
+    "All interactive elements must have data-testid attributes.",
+    "Use 'sonner' for toast notifications.",
+    "Ensure all forms have client-side validation with clear error messages.",
+    "Use Skeleton loaders instead of spinners for content loading."
+  ],
+  "instructions_to_main_agent": "You are building a PWA for low-literacy users. Prioritize clarity over complexity. Use the provided image URLs for the respective sections. Implement the 'Audio Button' pattern consistently across all forms. Use the Navy/Gold color scheme strictly as defined."
+}
