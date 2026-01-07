@@ -152,7 +152,7 @@ export const Register = () => {
               <SelectTrigger className="h-14 text-lg" data-testid="occupation-select">
                 <SelectValue placeholder="Select occupation" />
               </SelectTrigger>
-              <SelectContent>
+              <SelectContent className="bg-white/90 backdrop-blur-sm">
                 <SelectItem value="tailor">Tailor</SelectItem>
                 <SelectItem value="shopkeeper">Shopkeeper</SelectItem>
                 <SelectItem value="tea_stall">Tea Stall Owner</SelectItem>
@@ -177,7 +177,7 @@ export const Register = () => {
               <SelectTrigger className="h-14 text-lg" data-testid="revenue-select">
                 <SelectValue placeholder="Select range" />
               </SelectTrigger>
-              <SelectContent>
+              <SelectContent className="bg-white/90 backdrop-blur-sm">
                 <SelectItem value="0-10k">₹0 - ₹10,000</SelectItem>
                 <SelectItem value="10-25k">₹10,000 - ₹25,000</SelectItem>
                 <SelectItem value="25-50k">₹25,000 - ₹50,000</SelectItem>

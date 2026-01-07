@@ -25,8 +25,11 @@ export const Landing = () => {
             data-testid="landing-logo"
           />
           <h1 className="text-4xl md:text-6xl font-heading font-bold mb-6">
-            ektara
+            Ektara
           </h1>
+          <p className="text-xl md:text-2xl mb-4 text-white/90">
+            एक राह, एक भरोसा
+          </p>
           <p className="text-xl md:text-2xl mb-4 text-white/90">
             Credit + coaching for microentrepreneurs
           </p>
